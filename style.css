@@ -1,0 +1,248 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#081120;
+    color:white;
+}
+
+/* Navbar */
+
+.navbar{
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.nav-link{
+    margin-left:15px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#4da3ff !important;
+}
+
+/* Hero */
+
+.hero-section{
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url('yeni1.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    background:#4da3ff;
+    color:white;
+    padding:12px 35px;
+    border-radius:40px;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#1e7be6;
+    transform:scale(1.05);
+}
+
+/* Main Image */
+
+.image-section{
+    margin-top:-120px;
+}
+
+.main-image{
+    width:85%;
+    border-radius:30px;
+    box-shadow:0 0 30px rgba(77,163,255,0.4);
+}
+
+/* Sections */
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    color:#4da3ff;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.section-box{
+    background:#101b2d;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.section-box h2{
+    margin-bottom:25px;
+    color:#4da3ff;
+}
+
+.section-box p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* Skills */
+
+.skill-card{
+    background:#101b2d;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    font-size:22px;
+    transition:0.3s;
+    border:1px solid #1f3558;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    background:#16345f;
+}
+
+/* Timeline */
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.timeline-item{
+    background:#101b2d;
+    padding:25px;
+    border-left:5px solid #4da3ff;
+    border-radius:15px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.timeline-item:hover{
+    transform:translateX(10px);
+}
+
+/* Contact */
+
+.contact-box{
+    background:#101b2d;
+    padding:40px;
+    border-radius:25px;
+}
+
+.contact-box h2{
+    color:#4da3ff;
+    margin-bottom:30px;
+}
+
+.contact-info p{
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+form{
+    margin-top:30px;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:12px;
+    background:#0c1525;
+    color:white;
+    border:1px solid #1e3557;
+}
+
+form input:focus,
+form textarea:focus{
+    outline:none;
+    border-color:#4da3ff;
+    box-shadow:0 0 10px #4da3ff;
+}
+
+form button{
+    background:#4da3ff;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:30px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+form button:hover{
+    background:#1e7be6;
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#050b14;
+    margin-top:50px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:45px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+.main-image{
+    width:95%;
+}
+
+.section-title{
+    font-size:30px;
+}
+
+}
